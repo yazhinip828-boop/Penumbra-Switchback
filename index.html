@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penumbra Switchback — Observatory Action-Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">◐</div>
+        <div>
+          <h1>PENUMBRA SWITCHBACK</h1>
+          <p class="subtitle">Observatory Dome Inclinometer Run</p>
+        </div>
+      </div>
+
+      <nav class="phase-strip" id="phaseStrip" aria-label="Phases 1 to 10"></nav>
+
+      <div class="header-actions">
+        <button id="muteBtn" class="icon-btn" type="button" title="Toggle Sound (M)">
+          <span id="muteIcon">🔊</span>
+        </button>
+        <button id="restartBtn" class="icon-btn" type="button" title="Restart Phase (R)">
+          ↺ <span>Restart</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <div class="canvas-frame">
+        <canvas id="gameCanvas" width="1100" height="660"></canvas>
+
+        <!-- Phase brief & status overlay when docked or transitioning -->
+        <div class="phase-banner" id="phaseBanner">
+          <div class="phase-badge" id="phaseBadge">PHASE 1 / 10</div>
+          <div class="phase-meta">
+            <h2 id="phaseTitle">First Light</h2>
+            <p id="phaseChallenge">Hold Left or Right to tilt the rail. Counter-tilt to brake near the glowing exit.</p>
+          </div>
+          <div class="dock-prompt" id="dockPrompt">
+            Press <kbd>Space</kbd> to release capsule
+          </div>
+        </div>
+
+        <!-- Failure / Phase Clear / Victory Overlay -->
+        <div class="modal-overlay hidden" id="modalOverlay" role="dialog" aria-modal="true">
+          <div class="modal-card" id="modalCard">
+            <div class="modal-kicker" id="modalKicker">PHASE CLEARED</div>
+            <h2 id="modalTitle">First Light Complete</h2>
+            <p id="modalBody">The survey capsule reached the observatory exit safely.</p>
+            <div class="modal-stats" id="modalStats"></div>
+            <div class="modal-actions">
+              <button id="modalPrimaryBtn" class="btn-primary" type="button">Next Phase (Space)</button>
+              <button id="modalSecondaryBtn" class="btn-secondary" type="button">Replay Phase (R)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bottom-bar">
+      <div class="controls-legend">
+        <span><kbd>Space</kbd> Release</span>
+        <span><kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> Tilt Rail</span>
+        <span>Release keys to steady · Counter-tilt to brake</span>
+        <span><kbd>R</kbd> Restart Phase</span>
+      </div>
+
+      <div class="touch-controls" aria-label="On-screen tilt controls">
+        <button id="btnLeft" class="touch-btn" type="button">◀ Tilt Left</button>
+        <button id="btnRelease" class="touch-btn touch-accent" type="button">Release</button>
+        <button id="btnRight" class="touch-btn" type="button">Tilt Right ▶</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="levels.js"></script>
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
