@@ -58,3 +58,6 @@ Completing a phase allows players to progress through the game.
 ## Restart Functionality
 -Pressing R resets the capsule and platform angle immediately.
 -Lets players retry any phase cleanly from the start.
+## Win Message 
+-Displays a clear completion message when the capsule reaches the exit.
+-Prompts the player to advance to the next phase.
