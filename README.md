@@ -19,3 +19,7 @@ Completing a phase allows players to progress through the game.
 -Use the Right Arrow or D key to tilt right.
 -Press Space to release the tilt.
 -Press R to restart the current phase.
+## Capsule Movement
+-Gravity pulls the capsule smoothly along the platform.
+-Tilting the platform controls the capsule's rolling speed and direction.
+-Roll drag helps keep the capsule movement steady and balanced.
