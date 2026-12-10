@@ -64,3 +64,6 @@ Completing a phase allows players to progress through the game.
 ## Game-Over Message
 -Alerts the player when the capsule goes out of bounds.
 -Provides a quick prompt to restart and try again.
+## Bug Fixes
+-Verified smooth physics behavior across active game phases.
+-Ensured controls and phase resets respond reliably.
