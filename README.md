@@ -14,3 +14,8 @@ The game contains 10 phases.
 Each phase provides a new challenge.
 Players must guide the capsule safely towards the exit.
 Completing a phase allows players to progress through the game.
+## Player Controls
+-Use the Left Arrow or A key to tilt left.
+-Use the Right Arrow or D key to tilt right.
+-Press Space to release the tilt.
+-Press R to restart the current phase.
