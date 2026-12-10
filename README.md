@@ -43,3 +43,6 @@ Completing a phase allows players to progress through the game.
 ## Game Interface 
 -Display a clean, easy-to-read layout during gameplay.
 -Shows phase status and controls clearly on screen.
+## Button Styling
+-Uses clear, responsive buttons for menu and game actions.
+-Provides visual hover feedback for better usability.
