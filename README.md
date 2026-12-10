@@ -55,3 +55,6 @@ Completing a phase allows players to progress through the game.
 ## Pause Functionality
 -Allows players to pause gameplay at any moment.
 -Resumes smoothly without losing current capsule progress.
+## Restart Functionality
+-Pressing R resets the capsule and platform angle immediately.
+-Lets players retry any phase cleanly from the start.
