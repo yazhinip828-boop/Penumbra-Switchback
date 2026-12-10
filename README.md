@@ -27,3 +27,7 @@ Completing a phase allows players to progress through the game.
 -Platforms tilt left and right based on player input.
 -Releasing tilt returns the platform smoothly toward level balance.
 -Platform angles guide the capsule safely toward the exit.
+## Collision Detection
+-Detects contact between the capsule and platform surfaces.
+-Prevents the capsule from passing through solid obstacles.
+-Resets the phase if the capsule falls out of bounds.
