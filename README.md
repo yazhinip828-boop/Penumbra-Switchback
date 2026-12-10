@@ -9,3 +9,8 @@ The game users physics-based movement to control the capsule.
 -Platform tilting controls its direction.
 -Rolls drag helps control movement.
 -Exit detection helps identify successful completion.
+## Level Progression
+The game contains 10 phases.
+Each phase provides a new challenge.
+Players must guide the capsule safely towards the exit.
+Completing a phase allows players to progress through the game.
