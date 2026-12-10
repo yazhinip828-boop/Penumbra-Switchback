@@ -37,3 +37,6 @@ Completing a phase allows players to progress through the game.
 ## Level Information
 -Displays the current phase number and title clearly.
 -Includes 10 phases starting with First Light and Long Shadow.
+## Level Selection
+-Allows players to browse and select available phases from the menu.
+-Tracks unlocked phases as players progress through the game.
