@@ -67,3 +67,4 @@ Completing a phase allows players to progress through the game.
 ## Bug Fixes
 -Verified smooth physics behavior across active game phases.
 -Ensured controls and phase resets respond reliably.
+A 2D physics-based browser game where players tilt platforms to guide a capsule safely to the exit across 10 phases.
