@@ -40,3 +40,6 @@ Completing a phase allows players to progress through the game.
 ## Level Selection
 -Allows players to browse and select available phases from the menu.
 -Tracks unlocked phases as players progress through the game.
+## Game Interface 
+-Display a clean, easy-to-read layout during gameplay.
+-Shows phase status and controls clearly on screen.
