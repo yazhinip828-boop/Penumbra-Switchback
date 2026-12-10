@@ -61,3 +61,6 @@ Completing a phase allows players to progress through the game.
 ## Win Message 
 -Displays a clear completion message when the capsule reaches the exit.
 -Prompts the player to advance to the next phase.
+## Game-Over Message
+-Alerts the player when the capsule goes out of bounds.
+-Provides a quick prompt to restart and try again.
