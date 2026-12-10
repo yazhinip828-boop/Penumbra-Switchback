@@ -46,3 +46,6 @@ Completing a phase allows players to progress through the game.
 ## Button Styling
 -Uses clear, responsive buttons for menu and game actions.
 -Provides visual hover feedback for better usability.
+## Background Design
+-Features a high-contrast visual backdrop for clear visibility.
+-Enhances the atmosphere across all 10 game phases.
