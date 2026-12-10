@@ -31,3 +31,6 @@ Completing a phase allows players to progress through the game.
 -Detects contact between the capsule and platform surfaces.
 -Prevents the capsule from passing through solid obstacles.
 -Resets the phase if the capsule falls out of bounds.
+## Exit Detection
+-Checks when the capsule reaches the target exit zone.
+-Confirms phase completion and unlocks the next challenge.
