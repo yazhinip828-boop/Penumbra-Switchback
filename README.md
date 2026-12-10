@@ -49,3 +49,6 @@ Completing a phase allows players to progress through the game.
 ## Background Design
 -Features a high-contrast visual backdrop for clear visibility.
 -Enhances the atmosphere across all 10 game phases.
+## Sound Settings
+-Includes audio effects for movement, collisions, and phase completion.
+-Allows players to control game audio cleanly.
