@@ -34,3 +34,6 @@ Completing a phase allows players to progress through the game.
 ## Exit Detection
 -Checks when the capsule reaches the target exit zone.
 -Confirms phase completion and unlocks the next challenge.
+## Level Information
+-Displays the current phase number and title clearly.
+-Includes 10 phases starting with First Light and Long Shadow.
