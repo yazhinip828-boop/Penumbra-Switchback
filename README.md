@@ -23,3 +23,7 @@ Completing a phase allows players to progress through the game.
 -Gravity pulls the capsule smoothly along the platform.
 -Tilting the platform controls the capsule's rolling speed and direction.
 -Roll drag helps keep the capsule movement steady and balanced.
+## Platform Behaviour
+-Platforms tilt left and right based on player input.
+-Releasing tilt returns the platform smoothly toward level balance.
+-Platform angles guide the capsule safely toward the exit.
