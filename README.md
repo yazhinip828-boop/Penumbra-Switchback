@@ -52,3 +52,6 @@ Completing a phase allows players to progress through the game.
 ## Sound Settings
 -Includes audio effects for movement, collisions, and phase completion.
 -Allows players to control game audio cleanly.
+## Pause Functionality
+-Allows players to pause gameplay at any moment.
+-Resumes smoothly without losing current capsule progress.
